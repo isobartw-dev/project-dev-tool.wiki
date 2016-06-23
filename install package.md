@@ -1,6 +1,6 @@
 install package 是安裝 npm package 的指令；安裝 package.json 中 devDependencies 列出的 package list。
 
-![package](http://labs.isobar.com.tw/SnowHuang/github/package.jpg)
+![package](http://labs.isobar.com.tw/SnowHuang/github/devpackage.jpg)
 
 package list 包含 package 名稱及安裝的版本
 ```
